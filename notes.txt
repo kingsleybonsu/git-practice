@@ -1,0 +1,1 @@
+echo "Learned about git basics: git init , add . , commit and status" >notes.txt
